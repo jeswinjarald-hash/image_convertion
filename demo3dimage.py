@@ -24,8 +24,8 @@ except ImportError:
 # ==========================================================
 # CONFIGURATION
 # ==========================================================
-IMAGES_DIR = r"C:/Users/Gaming/Pictures/Coding_Projects/image_convertion/filtered_images"
-OUTPUT_DIR = r"C:/Users/Gaming/Pictures/Coding_Projects/image_convertion/output"
+IMAGES_DIR = r"D:\jeswin\git\image_convertion\filtered_images"
+OUTPUT_DIR = r"D:\jeswin\git\image_convertion\sample"
 
 # OPTIMIZATION & TUNING (BALANCED - Maximum Points with Quality)
 MAX_IMAGES = 120
@@ -358,8 +358,8 @@ def visualize_and_clean_point_cloud(ply_path):
         else:
             print("⚠️  Alpha Shape (Loose) produced empty mesh")
     except Exception as e:
-        print(f"⚠️  Poisson reconstruction failed: {e}")
-        log_debug(f"Poisson error details: {str(e)}", prefix="❌")
+        print(f"⚠️  Alpha Shape (Loose) failed: {e}")
+        log_debug(f"Alpha Shape (Loose) error details: {str(e)}", prefix="❌")
         import traceback
         log_debug(f"Traceback: {traceback.format_exc()}", prefix="❌")
     

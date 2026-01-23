@@ -11,7 +11,7 @@ from glob import glob
 from pathlib import Path
 
 class RobustReconstruction:
-    def __init__(self, image_folder, output_folder="output/stl_models"):
+    def __init__(self, image_folder, output_folder=r"D:\jeswin\git\image_convertion\sample"):
         self.image_folder = image_folder
         self.output_folder = output_folder
         os.makedirs(output_folder, exist_ok=True)
@@ -347,7 +347,7 @@ class RobustReconstruction:
 if __name__ == "__main__":
     # Configure
     INPUT_FOLDER = "filtered_images"
-    OUTPUT_FOLDER = "output/stl_models"
+    OUTPUT_FOLDER = r"D:\jeswin\git\image_convertion\sample"
     
     # Run robust reconstruction
     reconstructor = RobustReconstruction(INPUT_FOLDER, OUTPUT_FOLDER)

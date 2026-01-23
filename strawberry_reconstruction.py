@@ -414,6 +414,6 @@ def process_images_robust(input_folder, output_folder, max_images=15):
 
 if __name__ == "__main__":
     INPUT_FOLDER = "filtered_images"
-    OUTPUT_FOLDER = "output/stl_models"
+    OUTPUT_FOLDER = r"D:\jeswin\git\image_convertion\sample"
     
     mesh = process_images_robust(INPUT_FOLDER, OUTPUT_FOLDER, max_images=20)

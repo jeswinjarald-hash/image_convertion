@@ -238,7 +238,7 @@ def process_image_to_stl(image_path, output_path, relief=True, resize_width=400)
 if __name__ == "__main__":
     # Configuration
     input_folder = "filtered_images"
-    output_folder = "output/stl_models"
+    output_folder = r"D:\jeswin\git\image_convertion\sample"
     os.makedirs(output_folder, exist_ok=True)
     
     # Get all images

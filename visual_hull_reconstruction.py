@@ -261,7 +261,7 @@ def voxels_to_mesh(voxels, world_min, world_size):
 
 def main():
     input_folder = "filtered_images"
-    output_file = "output/stl_models/buddha_visual_hull.stl"
+    output_file = r"D:\jeswin\git\image_convertion\sample\buddha_visual_hull.stl"
     
     print("\n🎯 VISUAL HULL RECONSTRUCTION")
     print("="*70)

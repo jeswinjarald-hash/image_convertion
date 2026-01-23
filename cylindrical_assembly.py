@@ -204,7 +204,7 @@ def assemble_cylindrical_model(image_folder, output_path):
 
 if __name__ == "__main__":
     input_folder = "filtered_images"
-    output_file = "output/stl_models/buddha_cylindrical_assembly.stl"
+    output_file = r"D:\jeswin\git\image_convertion\sample\buddha_cylindrical_assembly.stl"
     
     print("\n🎯 ASSEMBLY METHOD")
     print("="*70)

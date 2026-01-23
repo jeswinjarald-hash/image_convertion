@@ -57,7 +57,7 @@ class ViewpointAnalyzer:
 class VolumetricReconstructor:
     """Volumetric 3D reconstruction using space carving"""
     
-    def __init__(self, image_folder, output_folder="output/stl_models"):
+    def __init__(self, image_folder, output_folder=r"D:\jeswin\git\image_convertion\sample\multiview_volumetric_recons"):
         self.image_folder = image_folder
         self.output_folder = output_folder
         os.makedirs(output_folder, exist_ok=True)
@@ -358,7 +358,7 @@ if __name__ == "__main__":
         from skimage import measure
     
     INPUT_FOLDER = "filtered_images"
-    OUTPUT_FOLDER = "output/stl_models"
+    OUTPUT_FOLDER = r"D:\jeswin\git\image_convertion\sample"
     
     reconstructor = VolumetricReconstructor(INPUT_FOLDER, OUTPUT_FOLDER)
     mesh = reconstructor.reconstruct(grid_size=96)  # Start with lower resolution
